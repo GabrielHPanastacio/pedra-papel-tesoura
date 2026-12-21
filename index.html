@@ -1,12 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pedra Papel Tesoura</title>
-    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    
+    <h1>Pedra Papel Tesoura</h1>
+
+    <div id="choices">
+        <button id="pedra">Pedra</button>
+        <button id="papel">Papel</button>
+        <button id="tesoura">Tesoura</button>
+    </div>
+
+    <div id="results">
+        <p id="round-result">Escolha uma opção para começar!</p>
+        <p id="score">Você: 0 | Computador: 0</p>
+        <p id="winner"></p>
+    </div>
 </body>
 </html>
